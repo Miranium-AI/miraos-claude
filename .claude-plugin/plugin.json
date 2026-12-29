@@ -1,0 +1,9 @@
+{
+  "name": "miraos",
+  "version": "1.2.0",
+  "description": "18 MiraOS workflows for customer records, projects, documents, scheduling, procurement, billing, hiring and operations. Available actions depend on workspace permissions.",
+  "author": {
+    "name": "Miranium AI LLC"
+  },
+  "homepage": "https://os.miranium.ai"
+}

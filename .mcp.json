@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "miraos": {
+      "type": "http",
+      "url": "https://api.os.miranium.ai/mcp"
+    }
+  }
+}
