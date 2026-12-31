@@ -5,5 +5,7 @@
   "author": {
     "name": "Miranium AI LLC"
   },
-  "homepage": "https://os.miranium.ai"
+  "homepage": "https://os.miranium.ai",
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://os.miranium.ai/privacy"
 }
