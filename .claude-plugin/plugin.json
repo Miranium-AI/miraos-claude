@@ -7,5 +7,14 @@
   },
   "homepage": "https://os.miranium.ai",
   "icon": ".claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://os.miranium.ai/privacy"
+  "privacyPolicyUrl": "https://os.miranium.ai/privacy",
+  "displayName": "MiraOS",
+  "keywords": [
+    "MiraOS",
+    "CRM",
+    "projects",
+    "knowledge",
+    "scheduling"
+  ],
+  "repository": "https://github.com/Miranium-AI/miraos-claude"
 }
